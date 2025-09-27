@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>l’Œil d’Opanoma</title>
+  <link rel="stylesheet" href="/src/style.css" />
+  <link href="https://fonts.googleapis.com/css?family=Quicksand&display=swap" rel="stylesheet">
+</head>
+<body>
+  <section class="hero" id="top">
+    <video class="hero-video" playsinline autoplay muted loop poster="/hero-poster.jpg">
+      <source src="/hero.mp4" type="video/mp4"/>
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="brand">
+        <span class="oeil-blanc">l’Œil</span>
+        <span class="de-rose">d’</span>
+        <span class="opanoma-orange">Opanoma</span>
+      </h1>
+      <img src="/img/logo.png" alt="Logo Opanoma" class="hero-logo hero-logo-large" />
+      <p class="tagline">Le pendule éclaire, le tarot révèle.</p>
+      <p class="baseline">Avec, en bonus, un tirage IA ludique.</p>
+      <button class="btn btn-entrer">Entrer</button>
+    </div>
+  </section>
+  <script type="module" src="/src/main.js"></script>
+  <script>
+    document.querySelector('.btn-entrer').addEventListener('click', function() {
+      window.location.href = 'accueil.html';
+    });
+  </script>
+</body>
+</html>
